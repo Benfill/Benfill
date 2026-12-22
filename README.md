@@ -1,65 +1,144 @@
-# Anass Benfillous
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Anass Benfillous, full-stack developer with a backend focus, Salé, Morocco">
+</p>
 
-**Full-stack developer with a backend focus, based in Salé, Morocco.**
+<p align="center">
+  <a href="https://benfill.vercel.app"><img src="assets/links/portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/benfill/"><img src="assets/links/linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:benfianass@gmail.com"><img src="assets/links/email.svg" height="38" alt="Email"></a>
+  <a href="https://benfill.vercel.app/Anass_Benfillous_CV_FullStack_EN.pdf"><img src="assets/links/cv-en.svg" height="38" alt="CV in English"></a>
+  <a href="https://benfill.vercel.app/Anass_Benfillous_CV_FullStack_FR.pdf"><img src="assets/links/cv-fr.svg" height="38" alt="CV in French"></a>
+</p>
 
-I build APIs with Spring Boot and Laravel, and interfaces with React and Next.js. I have done two internships and have worked as a freelancer since July 2025.
+## Hi, I'm Anass 👋
 
-I'm open to junior full-stack or backend roles, contracts and freelance projects, remote or in Morocco.
+I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **React** and **Next.js**. I completed two internships and have been freelancing since July 2025.
 
-[Portfolio](https://benfill.vercel.app) · [LinkedIn](https://www.linkedin.com/in/benfill/) · [Email](mailto:benfianass@gmail.com) · CV: [English](https://benfill.vercel.app/Anass_Benfillous_CV_FullStack_EN.pdf), [French](https://benfill.vercel.app/Anass_Benfillous_CV_FullStack_FR.pdf)
+- 💼 Open to junior full-stack and backend roles, contracts and freelance projects
+- 🌍 Remote or in Morocco
+- 🎬 Now finishing an application for a cinema in Meknes
 
-## Projects
+## 🚀 Projects
 
-### [Taskly](https://github.com/Benfill/taskly.digitalspeak.group): project and task management
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Benfill/taskly.digitalspeak.group"><img src="assets/projects/taskly.svg" width="100%" alt="Diagram of Taskly: Next.js interface, tasks API, authentication service and PostgreSQL"></a>
+      <h3><a href="https://github.com/Benfill/taskly.digitalspeak.group">Taskly</a></h3>
+      <p>Project and task management app from my final-year internship at Digital Speak Group. It has a separate authentication service and access control for each workspace.</p>
+      <p>
+        <img src="assets/skills/java.svg" height="24" alt="Java">
+        <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
+        <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+        <img src="assets/skills/postgresql.svg" height="24" alt="PostgreSQL">
+        <img src="assets/skills/docker.svg" height="24" alt="Docker">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://azhotels.vercel.app"><img src="assets/projects/azhotels.webp" width="100%" alt="AZ Hotels home page"></a>
+      <h3><a href="https://azhotels.vercel.app">AZ Hotels</a></h3>
+      <p>Hotel booking platform built by a team of three. I was the main contributor to the API. The server is now offline, so the demo shows the interface only.</p>
+      <p>
+        <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
+        <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+        <img src="assets/skills/typescript.svg" height="24" alt="TypeScript">
+        <img src="assets/skills/postgresql.svg" height="24" alt="PostgreSQL">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/projects/camera.webp" width="100%" alt="Home page of the Camera cinema application">
+      <h3>Camera (in progress)</h3>
+      <p>Application for a cinema in Meknes, with one API and two web interfaces. It is almost finished.</p>
+      <p>
+        <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
+        <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.fiduciaireabdou.ma"><img src="assets/projects/fiduciaire-abdou.webp" width="100%" alt="Fiduciaire Abdou home page"></a>
+      <h3><a href="https://www.fiduciaireabdou.ma">Fiduciaire Abdou</a></h3>
+      <p>Website for an accounting firm, in French and Arabic, with a blog and online appointment booking.</p>
+      <p>
+        <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+        <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://snack-dada-sfia.vercel.app"><img src="assets/projects/snack-dada-sfia.webp" width="100%" alt="Snack Dada Sfia home page"></a>
+      <h3><a href="https://snack-dada-sfia.vercel.app">Snack Dada Sfia</a></h3>
+      <p>Website for a Moroccan restaurant, with its menu, videos and contact details.</p>
+      <p>
+        <img src="assets/skills/react.svg" height="24" alt="React">
+        <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ak-technology.vercel.app"><img src="assets/projects/ak-technology.webp" width="100%" alt="AK Technology home page"></a>
+      <h3><a href="https://ak-technology.vercel.app">AK Technology</a></h3>
+      <p>Business product catalogue with quote requests and an admin area. The data is kept in Google Sheets. <a href="https://github.com/Benfill/AK-TECHNOLOGY">See the code</a>.</p>
+      <p>
+        <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+        <img src="assets/skills/typescript.svg" height="24" alt="TypeScript">
+        <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
+      </p>
+    </td>
+  </tr>
+</table>
 
-Built during my final-year internship at Digital Speak Group.
+**More code**
 
-- REST API for workspaces, folders, lists, tasks, statuses and tags
-- Separate authentication service with JWT and roles, and access control for each workspace
-- Runs with Docker Compose
+- [Meknes Distribution](https://github.com/Benfill/Meknes_Distribution) is a desktop app for managing client files, built by two interns. I wrote the Laravel API and contributed to the React interface.
+- [Citronix](https://github.com/Benfill/Citronix) is a Spring Boot API for managing a lemon farm, tested with JUnit and Mockito.
 
-`Java 17` `Spring Boot 3` `PostgreSQL` `Next.js` `TypeScript`
+## 🛠️ Skills
 
-### AZ Hotels: hotel booking platform
+**Backend**
 
-Built by a team of three. I was the main contributor to the API: reservations, rooms, conference rooms and discounts. The server is shut down, so the [demo](https://azhotels.vercel.app) shows the interface only.
+<p>
+  <img src="assets/skills/java.svg" height="34" alt="Java">
+  <img src="assets/skills/spring.svg" height="34" alt="Spring Boot">
+  <img src="assets/skills/php.svg" height="34" alt="PHP">
+  <img src="assets/skills/laravel.svg" height="34" alt="Laravel">
+  <img src="assets/skills/python.svg" height="34" alt="Python">
+  <img src="assets/skills/fastapi.svg" height="34" alt="FastAPI">
+</p>
 
-`Spring Boot` `PostgreSQL` `Next.js` `TypeScript`
+**Frontend**
 
-### Camera: cinema application (in progress)
+<p>
+  <img src="assets/skills/typescript.svg" height="34" alt="TypeScript">
+  <img src="assets/skills/javascript.svg" height="34" alt="JavaScript">
+  <img src="assets/skills/react.svg" height="34" alt="React">
+  <img src="assets/skills/nextjs.svg" height="34" alt="Next.js">
+  <img src="assets/skills/angular.svg" height="34" alt="Angular">
+  <img src="assets/skills/tailwindcss.svg" height="34" alt="Tailwind CSS">
+</p>
 
-Application for a cinema in Meknes, close to completion: a Spring Boot API and two Next.js interfaces.
+**Databases**
 
-`Spring Boot` `Next.js`
+<p>
+  <img src="assets/skills/postgresql.svg" height="34" alt="PostgreSQL">
+  <img src="assets/skills/mysql.svg" height="34" alt="MySQL">
+  <img src="assets/skills/mongodb.svg" height="34" alt="MongoDB">
+</p>
 
-### [Fiduciaire Abdou](https://www.fiduciaireabdou.ma): website for an accounting firm
+**Tools**
 
-French and Arabic content with right-to-left layout, a blog, appointment booking and multilingual SEO.
+<p>
+  <img src="assets/skills/docker.svg" height="34" alt="Docker">
+  <img src="assets/skills/git.svg" height="34" alt="Git">
+  <img src="assets/skills/linux.svg" height="34" alt="Linux">
+  <img src="assets/skills/maven.svg" height="34" alt="Maven">
+  <img src="assets/skills/vercel.svg" height="34" alt="Vercel">
+  <img src="assets/skills/jira.svg" height="34" alt="Jira">
+</p>
 
-`Next.js` `Tailwind CSS` `i18n`
+## 🎓 Education
 
-### [Meknes Distribution](https://github.com/Benfill/Meknes_Distribution): client file management
-
-Desktop application built during an internship, in a team of two. I was responsible for the Laravel API and contributed to the React interface.
-
-`Laravel 10` `MySQL` `React` `Tauri`
-
-### More code
-
-- [AK Technology](https://github.com/Benfill/AK-TECHNOLOGY): B2B catalogue with quote requests and an admin area, using Google Sheets as its database
-- [Citronix](https://github.com/Benfill/Citronix): Spring Boot API to manage a lemon farm, with JUnit and Mockito tests
-
-## Skills
-
-| | |
-|---|---|
-| **Backend** | Java, Spring Boot, Spring Security, Spring Data JPA, PHP, Laravel, Python (FastAPI) |
-| **Frontend** | TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS |
-| **Databases** | PostgreSQL, MySQL, MongoDB |
-| **Tools** | Git, Docker, Linux, Maven, Vercel, Jira |
-
-## Education
-
-- **YouCode (UM6P)**, web developer, full-stack speciality, Java / Angular track, 2023 – 2025
-- **1337 (42 Network, UM6P)**, computer science programme, 2021 – 2022
-- **ALX (Mastercard Foundation)**, Software Engineering programme, online, 2024
+- **YouCode (UM6P)**, 2023–2025: web development, full-stack speciality, Java and Angular track
+- **ALX (Mastercard Foundation)**, 2024: online software engineering programme
+- **1337 (42 Network, UM6P)**, 2021–2022: computer science programme
