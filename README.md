@@ -22,9 +22,15 @@ Built during my final-year internship at Digital Speak Group.
 
 ### AZ Hotels: hotel booking platform
 
-Built for a client by a team of three. I was the main contributor to the API: reservations, rooms, conference rooms and discounts. The client has shut down its server, so the [demo](https://azhotels.vercel.app) shows the interface only.
+Built by a team of three. I was the main contributor to the API: reservations, rooms, conference rooms and discounts. The server is shut down, so the [demo](https://azhotels.vercel.app) shows the interface only.
 
 `Spring Boot` `PostgreSQL` `Next.js` `TypeScript`
+
+### Camera: cinema application (in progress)
+
+Application for a cinema in Meknes, close to completion: a Spring Boot API and two Next.js interfaces.
+
+`Spring Boot` `Next.js`
 
 ### [Fiduciaire Abdou](https://www.fiduciaireabdou.ma): website for an accounting firm
 
