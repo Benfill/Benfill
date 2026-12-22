@@ -59,7 +59,7 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
     <td width="50%" valign="top">
       <a href="https://www.fiduciaireabdou.ma"><img src="assets/projects/fiduciaire-abdou.webp" width="100%" alt="Fiduciaire Abdou home page"></a>
       <h3><a href="https://www.fiduciaireabdou.ma">Fiduciaire Abdou</a></h3>
-      <p>Website for an accounting firm, in French and Arabic, with a blog and online appointment booking.</p>
+      <p>Website for an accounting firm, in French, Arabic and English, with a blog and online appointment booking.</p>
       <p>
         <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
         <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
