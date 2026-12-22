@@ -1,288 +1,65 @@
-<h1 align="center">Hi 👋, I'm Anass Benfillous</h1>
-
-<h3 align="center">
-  Junior Fullstack Developer based in Rabat / Salé, Morocco
-</h3>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0E75B6&center=true&vCenter=true&width=780&lines=Junior+Fullstack+Developer;Java+%2F+Spring+Boot+%C2%B7+Laravel;React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+and+shipping+real+web+projects"
-      alt="Anass Benfillous typing animation"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Benfill&label=Profile%20views&color=0e75b6&style=flat"
-    alt="Benfill profile views"
-  />
-</p>
-
-<p align="center">
-  <a href="https://benfill.vercel.app">
-    <img
-      src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"
-      alt="Anass Benfillous Portfolio"
-    />
-  </a>
-
-  <a href="https://www.linkedin.com/in/benfill">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="Anass Benfillous LinkedIn"
-    />
-  </a>
-
-  <a href="mailto:benfianass@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email Anass Benfillous"
-    />
-  </a>
-</p>
+# Anass Benfillous
 
----
+**Full-stack developer with a backend focus, based in Salé, Morocco.**
 
-## About Me
+I build APIs with Spring Boot and Laravel, and interfaces with React and Next.js. I have done two internships and have worked as a freelancer since July 2025.
 
-* 🔭 I’m currently building and improving **fullstack web applications**
-* 🌱 I’m strengthening my skills in **Spring Boot, Next.js, application architecture, Docker and deployment**
-* 👨‍💻 My projects are available at [benfill.vercel.app](https://benfill.vercel.app)
-* 💼 I’m open to **junior fullstack opportunities, internships, freelance projects and collaborations**
-* 💬 Ask me about **Java, Spring Boot, Laravel, React, Next.js and TypeScript**
-* 📫 Reach me at [benfianass@gmail.com](mailto:benfianass@gmail.com)
+I'm open to junior full-stack or backend roles, contracts and freelance projects, remote or in Morocco.
 
-I build web applications from backend APIs to responsive user interfaces, with a focus on clean structure, mobile-first design and practical delivery.
+[Portfolio](https://benfill.vercel.app) · [LinkedIn](https://www.linkedin.com/in/benfill/) · [Email](mailto:benfianass@gmail.com) · CV: [English](https://benfill.vercel.app/Anass_Benfillous_CV_FullStack_EN.pdf), [French](https://benfill.vercel.app/Anass_Benfillous_CV_FullStack_FR.pdf)
 
-I continue improving through real projects, freelance work, internships and hands-on learning.
+## Projects
 
----
+### [Taskly](https://github.com/Benfill/taskly.digitalspeak.group): project and task management
 
-## Languages and Tools
+Built during my final-year internship at Digital Speak Group.
 
-### Programming Languages
+- REST API for workspaces, folders, lists, tasks, statuses and tags
+- Separate authentication service with JWT and roles, and access control for each workspace
+- Runs with Docker Compose
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=java,js,ts,php&theme=dark"
-      alt="Java, JavaScript, TypeScript and PHP"
-    />
-  </a>
-</p>
+`Java 17` `Spring Boot 3` `PostgreSQL` `Next.js` `TypeScript`
 
-`Java` `JavaScript` `TypeScript` `PHP`
+### AZ Hotels: hotel booking platform
 
-### Backend Development
+Built by a team of three. I was the main contributor to the API: reservations, rooms, conference rooms and discounts. The server is shut down, so the [demo](https://azhotels.vercel.app) shows the interface only.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=spring,laravel,nodejs&theme=dark"
-      alt="Spring Boot, Laravel and Node.js"
-    />
-  </a>
-</p>
+`Spring Boot` `PostgreSQL` `Next.js` `TypeScript`
 
-`Spring Boot` `Spring MVC` `Spring Data` `Spring Security` `Laravel` `Node.js` `REST APIs`
+### Camera: cinema application (in progress)
 
-### Frontend Development
+Application for a cinema in Meknes, close to completion: a Spring Boot API and two Next.js interfaces.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,bootstrap,materialui&theme=dark"
-      alt="React, Next.js, Angular, Tailwind CSS, Bootstrap and Material UI"
-    />
-  </a>
-</p>
+`Spring Boot` `Next.js`
 
-`React` `Next.js` `Angular` `Tailwind CSS` `Bootstrap` `Material UI`
+### [Fiduciaire Abdou](https://www.fiduciaireabdou.ma): website for an accounting firm
 
-### Databases
+French and Arabic content with right-to-left layout, a blog, appointment booking and multilingual SEO.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark"
-      alt="PostgreSQL, MySQL and MongoDB"
-    />
-  </a>
-</p>
+`Next.js` `Tailwind CSS` `i18n`
 
-`PostgreSQL` `MySQL` `MongoDB` `MariaDB`
+### [Meknes Distribution](https://github.com/Benfill/Meknes_Distribution): client file management
 
-### Tools and Deployment
+Desktop application built during an internship, in a team of two. I was responsible for the Laravel API and contributed to the React interface.
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,idea&theme=dark"
-      alt="Git, GitHub, Docker, Vercel, Visual Studio Code and JetBrains IDEs"
-    />
-  </a>
-</p>
+`Laravel 10` `MySQL` `React` `Tauri`
 
-`Git` `GitHub` `Docker` `Vercel` `VS Code` `PhpStorm` `Eclipse` `Jira`
+### More code
 
----
+- [AK Technology](https://github.com/Benfill/AK-TECHNOLOGY): B2B catalogue with quote requests and an admin area, using Google Sheets as its database
+- [Citronix](https://github.com/Benfill/Citronix): Spring Boot API to manage a lemon farm, with JUnit and Mockito tests
 
-## Selected Projects
+## Skills
 
-### 🏨 AZ Hotels — Hotel Booking Platform
-
-A fullstack hotel booking platform for presenting hotels, rooms, offers and a clear reservation flow.
-
-**Technologies:** `Spring Boot` `Next.js` `TypeScript` `Tailwind CSS` `PostgreSQL`
-
-[View project](https://azhotels.vercel.app)
-
----
-
-### ✅ Taskly — Project and Task Management Platform
-
-A project management application with workspaces, tasks, progress tracking and collaborative organization.
-
-**Technologies:** `Spring Boot` `Next.js` `TypeScript` `Tailwind CSS` `PostgreSQL`
-
----
-
-### 📊 Fiduciaire Abdou — Bilingual Business Website
-
-A professional website for an accounting office with service pages, French and Arabic content, RTL support, local SEO and direct contact.
-
-**Technologies:** `Next.js` `Tailwind CSS` `SEO` `i18n` `RTL`
-
-[Visit live website](https://www.fiduciaireabdou.ma)
-
----
-
-### 💻 AK Technology — B2B Catalog Website
-
-A B2B catalog website for IT and office supplies with structured offers and a quotation request flow.
-
-**Technologies:** `Next.js` `Tailwind CSS` `Google Sheets API`
-
-[View project](https://ak-technology.vercel.app)
-
----
-
-### 📁 Meknes Distribution — Client File Management App
-
-An internal application developed during my PFA internship for managing client files and commercial documents.
-
-**Technologies:** `Laravel` `React.js` `Tauri` `Tailwind CSS`
-
-<p align="center">
-  <a href="https://benfill.vercel.app">
-    <img
-      src="https://img.shields.io/badge/View_All_Projects-Portfolio-0E75B6?style=for-the-badge&logo=vercel&logoColor=white"
-      alt="View all Anass Benfillous projects"
-    />
-  </a>
-</p>
-
----
-
-## Experience
-
-### Fullstack Developer — Freelance
-
-**July 2025 — Present**
-
-Building websites and web applications for small businesses, service providers, restaurants, B2B catalogs and professional projects.
-
-* Developing responsive and mobile-first user interfaces
-* Integrating frontend applications with backend services and APIs
-* Deploying and maintaining web projects
-* Improving contact flows, forms, SEO structure and user experience
-
-**Technologies:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Laravel` `Spring Boot` `Git` `Vercel`
-
-### Fullstack Developer Intern — Digital Speak Group
-
-**April 2025 — July 2025**
-
-Worked on Taskly, a collaborative project and task management platform.
-
-* Developed modules for workspaces, tasks, organization and progress tracking
-* Contributed to the frontend, backend and database structure
-
-**Technologies:** `Spring Boot` `Next.js` `TypeScript` `Tailwind CSS` `PostgreSQL`
-
-### Fullstack Developer Intern — Meknes Distribution
-
-**May 2024 — July 2024**
-
-Built an application for managing client files and commercial documents.
-
-* Developed backend features with Laravel
-* Worked on the React user interface
-* Contributed to the Tauri desktop application
-
-**Technologies:** `Laravel` `React.js` `Tauri` `Tailwind CSS`
-
----
+| | |
+|---|---|
+| **Backend** | Java, Spring Boot, Spring Security, Spring Data JPA, PHP, Laravel, Python (FastAPI) |
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS |
+| **Databases** | PostgreSQL, MySQL, MongoDB |
+| **Tools** | Git, Docker, Linux, Maven, Vercel, Jira |
 
 ## Education
 
-### YouCode — UM6P
-
-**Full-Stack Web Development — Java / Angular specialization**
-
-2023 — 2025
-
-### 1337 — 42Network / UM6P
-
-**Computer Science**
-
-2021 — 2022
-
----
-
-## Certifications
-
-* **Software Developer — Java & Angular Specialization**, YouCode — 2025
-* **Software Engineer**, ALX — Mastercard Foundation — 2024
-
----
-
-## What I'm Looking For
-
-I'm open to junior fullstack developer opportunities, internships, freelance projects and collaborations where I can contribute, learn and improve through real-world work.
-
----
-
-<h3 align="center">Let's connect and build something useful</h3>
-
-<p align="center">
-  <a href="https://benfill.vercel.app">
-    <img
-      src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"
-      alt="Portfolio"
-    />
-  </a>
-
-  <a href="https://www.linkedin.com/in/benfill">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-
-  <a href="https://github.com/Benfill">
-    <img
-      src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
-  </a>
-
-  <a href="mailto:benfianass@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-</p>
+- **YouCode (UM6P)**, web developer, full-stack speciality, Java / Angular track, 2023 – 2025
+- **1337 (42 Network, UM6P)**, computer science programme, 2021 – 2022
+- **ALX (Mastercard Foundation)**, Software Engineering programme, online, 2024
