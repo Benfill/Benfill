@@ -12,7 +12,7 @@
 
 ## Hi, I'm Anass 👋
 
-I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **React** and **Next.js**. I completed two internships and have been freelancing since July 2025.
+I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **React** and **Next.js**. I have also built a mobile app with **React Native** and worked on a desktop app with **Tauri**. I completed two internships and have been freelancing since July 2025.
 
 - 💼 Open to junior full-stack and backend roles, contracts and freelance projects
 - 🌍 Remote or in Morocco
@@ -87,11 +87,33 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Benfill/weather_app"><img src="assets/projects/weather-app.webp" width="100%" alt="Two screens of the weather app"></a>
+      <h3><a href="https://github.com/Benfill/weather_app">Weather App</a></h3>
+      <p>Mobile app that shows the weather where you are or in the city you choose, with the forecast for the next hours and days.</p>
+      <p>
+        <img src="assets/skills/reactnative.svg" height="24" alt="React Native">
+        <img src="assets/skills/expo.svg" height="24" alt="Expo">
+        <img src="assets/skills/typescript.svg" height="24" alt="TypeScript">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Benfill/Meknes_Distribution"><img src="assets/projects/meknes-distribution.webp" width="100%" alt="Welcome screen of the Meknes Distribution application"></a>
+      <h3><a href="https://github.com/Benfill/Meknes_Distribution">Meknes Distribution</a></h3>
+      <p>Desktop app for managing client files, built by two interns. I wrote the Laravel API and contributed to the React interface.</p>
+      <p>
+        <img src="assets/skills/tauri.svg" height="24" alt="Tauri">
+        <img src="assets/skills/react.svg" height="24" alt="React">
+        <img src="assets/skills/laravel.svg" height="24" alt="Laravel">
+      </p>
+    </td>
+  </tr>
 </table>
 
 **More code**
 
-- [Meknes Distribution](https://github.com/Benfill/Meknes_Distribution) is a desktop app for managing client files, built by two interns. I wrote the Laravel API and contributed to the React interface.
+- [NexusBank](https://github.com/Benfill/nexusbank-microservices) is a learning project: a bank split into Spring Boot microservices, with a gateway, a service registry and central configuration.
 - [Citronix](https://github.com/Benfill/Citronix) is a Spring Boot API for managing a lemon farm, tested with JUnit and Mockito.
 
 ## 🛠️ Skills
@@ -126,14 +148,36 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
   <img src="assets/skills/mongodb.svg" height="34" alt="MongoDB">
 </p>
 
-**Tools**
+**Mobile and desktop**
+
+<p>
+  <img src="assets/skills/reactnative.svg" height="34" alt="React Native">
+  <img src="assets/skills/expo.svg" height="34" alt="Expo">
+  <img src="assets/skills/tauri.svg" height="34" alt="Tauri">
+</p>
+
+**DevOps**
 
 <p>
   <img src="assets/skills/docker.svg" height="34" alt="Docker">
-  <img src="assets/skills/git.svg" height="34" alt="Git">
+  <img src="assets/skills/githubactions.svg" height="34" alt="GitHub Actions">
   <img src="assets/skills/linux.svg" height="34" alt="Linux">
-  <img src="assets/skills/maven.svg" height="34" alt="Maven">
   <img src="assets/skills/vercel.svg" height="34" alt="Vercel">
+</p>
+
+**AI**
+
+<p>
+  <img src="assets/skills/n8n.svg" height="34" alt="n8n">
+</p>
+
+I have worked on document reading with OCR (Tesseract) and added an n8n chat to a website. I also use AI tools every day to code faster.
+
+**Tools**
+
+<p>
+  <img src="assets/skills/git.svg" height="34" alt="Git">
+  <img src="assets/skills/maven.svg" height="34" alt="Maven">
   <img src="assets/skills/jira.svg" height="34" alt="Jira">
 </p>
 
