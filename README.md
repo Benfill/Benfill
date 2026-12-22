@@ -140,5 +140,4 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
 ## 🎓 Education
 
 - **YouCode (UM6P)**, 2023–2025: web development, full-stack speciality, Java and Angular track
-- **ALX (Mastercard Foundation)**, 2024: online software engineering programme
 - **1337 (42 Network, UM6P)**, 2021–2022: computer science programme
