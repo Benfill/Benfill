@@ -14,7 +14,8 @@
 
 I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **React** and **Next.js**. I have also built a mobile app with **React Native** and worked on a desktop app with **Tauri**. I completed two internships and have been freelancing since July 2025.
 
-- 💼 Open to junior full-stack and backend roles, contracts and freelance projects
+- 🏢 For businesses: I build websites and business apps, on my own or with a team. [Accounting firms](https://benfill.vercel.app/creation-site-web-cabinet-comptable) can see what I offer them (page in French)
+- 💼 For recruiters: open to junior full-stack and backend roles and contracts
 - 🌍 Remote or in Morocco
 - 🎬 Now finishing an application for a cinema in Meknes
 
@@ -23,15 +24,12 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Benfill/taskly.digitalspeak.group"><img src="assets/projects/taskly.svg" width="100%" alt="Diagram of Taskly: Next.js interface, tasks API, authentication service and PostgreSQL"></a>
-      <h3><a href="https://github.com/Benfill/taskly.digitalspeak.group">Taskly</a></h3>
-      <p>Project and task management app from my final-year internship at Digital Speak Group. It has a separate authentication service and access control for each workspace.</p>
+      <a href="https://www.fiduciaireabdou.ma"><img src="assets/projects/fiduciaire-abdou.webp" width="100%" alt="Fiduciaire Abdou home page"></a>
+      <h3><a href="https://www.fiduciaireabdou.ma">Fiduciaire Abdou</a></h3>
+      <p>Website for an accounting firm, in French, Arabic and English, with a blog and online appointment booking. The firm was founded by my father.</p>
       <p>
-        <img src="assets/skills/java.svg" height="24" alt="Java">
-        <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
         <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
-        <img src="assets/skills/postgresql.svg" height="24" alt="PostgreSQL">
-        <img src="assets/skills/docker.svg" height="24" alt="Docker">
+        <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -48,20 +46,24 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/projects/camera.webp" width="100%" alt="Home page of the Camera cinema application">
-      <h3>Camera (in progress)</h3>
-      <p>Application for a cinema in Meknes, with one API and two web interfaces. It is almost finished.</p>
+      <a href="https://github.com/Benfill/taskly.digitalspeak.group"><img src="assets/projects/taskly.svg" width="100%" alt="Diagram of Taskly: Next.js interface, tasks API, authentication service and PostgreSQL"></a>
+      <h3><a href="https://github.com/Benfill/taskly.digitalspeak.group">Taskly</a></h3>
+      <p>Project and task management app from my final-year internship at Digital Speak Group. It has a separate authentication service and access control for each workspace.</p>
       <p>
+        <img src="assets/skills/java.svg" height="24" alt="Java">
         <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
         <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+        <img src="assets/skills/postgresql.svg" height="24" alt="PostgreSQL">
+        <img src="assets/skills/docker.svg" height="24" alt="Docker">
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.fiduciaireabdou.ma"><img src="assets/projects/fiduciaire-abdou.webp" width="100%" alt="Fiduciaire Abdou home page"></a>
-      <h3><a href="https://www.fiduciaireabdou.ma">Fiduciaire Abdou</a></h3>
-      <p>Website for an accounting firm, in French, Arabic and English, with a blog and online appointment booking.</p>
+      <a href="https://ak-technology.vercel.app"><img src="assets/projects/ak-technology.webp" width="100%" alt="AK Technology home page"></a>
+      <h3><a href="https://ak-technology.vercel.app">AK Technology</a></h3>
+      <p>Business product catalogue with quote requests and an admin area. The data is kept in Google Sheets. <a href="https://github.com/Benfill/AK-TECHNOLOGY">See the code</a>.</p>
       <p>
         <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
+        <img src="assets/skills/typescript.svg" height="24" alt="TypeScript">
         <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
       </p>
     </td>
@@ -77,13 +79,12 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ak-technology.vercel.app"><img src="assets/projects/ak-technology.webp" width="100%" alt="AK Technology home page"></a>
-      <h3><a href="https://ak-technology.vercel.app">AK Technology</a></h3>
-      <p>Business product catalogue with quote requests and an admin area. The data is kept in Google Sheets. <a href="https://github.com/Benfill/AK-TECHNOLOGY">See the code</a>.</p>
+      <img src="assets/projects/camera.webp" width="100%" alt="Home page of the Camera cinema application">
+      <h3>Camera (in progress)</h3>
+      <p>Application for a cinema in Meknes, with one API and two web interfaces. It is almost finished.</p>
       <p>
+        <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
         <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
-        <img src="assets/skills/typescript.svg" height="24" alt="TypeScript">
-        <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
       </p>
     </td>
   </tr>
