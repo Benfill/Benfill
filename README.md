@@ -26,7 +26,7 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
     <td width="50%" valign="top">
       <a href="https://www.fiduciaireabdou.ma"><img src="assets/projects/fiduciaire-abdou.webp" width="100%" alt="Fiduciaire Abdou home page"></a>
       <h3><a href="https://www.fiduciaireabdou.ma">Fiduciaire Abdou</a></h3>
-      <p>Website for an accounting firm, in French, Arabic and English, with a blog and online appointment booking. The firm was founded by my father.</p>
+      <p>Website for an accounting firm, in French, Arabic and English, with a blog and an appointment request form. The firm was founded by my father.</p>
       <p>
         <img src="assets/skills/nextjs.svg" height="24" alt="Next.js">
         <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS">
@@ -79,8 +79,8 @@ I build APIs with **Spring Boot** and **Laravel**, and web interfaces with **Rea
       </p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/projects/camera.webp" width="100%" alt="Home page of the Camera cinema application">
-      <h3>Camera (in progress)</h3>
+      <img src="assets/projects/camera.webp" width="100%" alt="Home page of the Cinecamera application">
+      <h3>Cinecamera (in progress)</h3>
       <p>Application for a cinema in Meknes, with one API and two web interfaces. It is almost finished.</p>
       <p>
         <img src="assets/skills/spring.svg" height="24" alt="Spring Boot">
